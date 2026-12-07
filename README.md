@@ -1,6 +1,6 @@
 # Brick kilns in Lahore District, mapped from free satellite imagery
 
-**A Spatialox study** · Hira Rafi · 7 December 2026 · [spatialox.com](https://spatialox.com)
+**A Spatialox study** · MHWAHLA · 7 December 2026 · [spatialox.com](https://spatialox.com)
 
 An AI model trained on public kiln labels from across South Asia searched a cloud-free Sentinel-2 composite of Lahore District for brick kilns. Its detections were compared with the published kiln list for Pakistan's Indo-Gangetic Plain (the IGP list, [Hamdani et al. 2025](https://doi.org/10.1038/s41597-025-05148-9)), and every detection that the list doesn't have was checked by eye in Google Earth Pro. The outcome is an updated kiln list for the district, with every file and script needed to repeat the work.
 
