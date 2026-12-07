@@ -1,0 +1,22 @@
+{
+ "images": {
+  "train": 90187,
+  "lahore": 212,
+  "val": 23901
+ },
+ "boxes": {
+  "lahore/FCBK": 202,
+  "lahore/Zigzag": 103,
+  "train/CFCBK": 2381,
+  "train/FCBK": 41153,
+  "train/Zigzag": 32840,
+  "val/CFCBK": 649,
+  "val/FCBK": 11299,
+  "val/Zigzag": 9021
+ },
+ "lahore_reference_kilns": 157,
+ "lahore_reference_by_class": {
+  "FCBK": 105,
+  "Zigzag": 52
+ }
+}

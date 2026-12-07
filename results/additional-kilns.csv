@@ -1,0 +1,13 @@
+kiln_id,detection_id,type,confidence,lat,lon,length_m,width_m,bearing_deg,sentinelkilndb_id,source,google_maps
+SPX-LHR-01,LHR-0023,FCBK,0.6341,31.563097,74.550304,99.2,48.3,89.6,SKDB-0064,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.563097,74.550304,400m/data=!3m1!1e3"
+SPX-LHR-02,LHR-0031,FCBK,0.6156,31.30076,74.132351,97.3,45.9,126.6,SKDB-0087,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.300760,74.132351,400m/data=!3m1!1e3"
+SPX-LHR-03,LHR-0041,FCBK,0.5968,31.564823,74.497288,107.2,48.8,12.3,SKDB-0156,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.564823,74.497288,400m/data=!3m1!1e3"
+SPX-LHR-04,LHR-0048,FCBK,0.5854,31.563129,74.540222,108.4,48.9,89.7,,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.563129,74.540222,400m/data=!3m1!1e3"
+SPX-LHR-05,LHR-0055,FCBK,0.5785,31.394728,74.403424,102.3,49.7,109.3,SKDB-0056,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.394728,74.403424,400m/data=!3m1!1e3"
+SPX-LHR-06,LHR-0059,FCBK,0.5716,31.248152,74.246148,113.2,53.1,115.2,,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.248152,74.246148,400m/data=!3m1!1e3"
+SPX-LHR-07,LHR-0094,FCBK,0.5296,31.627206,74.478785,105.4,53.1,92.1,,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.627206,74.478785,400m/data=!3m1!1e3"
+SPX-LHR-08,LHR-0118,FCBK,0.4879,31.582006,74.425951,102.8,48.2,97.9,SKDB-0032,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.582006,74.425951,400m/data=!3m1!1e3"
+SPX-LHR-09,LHR-0126,FCBK,0.4799,31.643601,74.479574,89.4,48.6,91.9,SKDB-0085,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.643601,74.479574,400m/data=!3m1!1e3"
+SPX-LHR-10,LHR-0174,FCBK,0.4136,31.250208,74.232314,112.2,49.6,24.7,SKDB-0127,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.250208,74.232314,400m/data=!3m1!1e3"
+SPX-LHR-11,LHR-0179,FCBK,0.4101,31.276728,74.251948,102.0,53.4,92.1,SKDB-0017,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.276728,74.251948,400m/data=!3m1!1e3"
+SPX-LHR-12,LHR-0186,FCBK,0.4026,31.626076,74.504586,69.8,39.3,89.0,,Added by Spatialox: model detection checked by eye,"https://www.google.com/maps/@31.626076,74.504586,400m/data=!3m1!1e3"

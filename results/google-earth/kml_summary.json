@@ -1,0 +1,10 @@
+{
+  "conf": 0.4,
+  "radius_m": 100.0,
+  "igp_in_district": 184,
+  "igp_detected": 118,
+  "igp_not_detected": 66,
+  "detections": 187,
+  "detections_in_igp": 118,
+  "detections_not_in_igp": 69
+}

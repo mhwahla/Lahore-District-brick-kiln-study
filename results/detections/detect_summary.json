@@ -1,0 +1,22 @@
+{
+ "days": [
+  "2026-10-18",
+  "2026-10-28",
+  "2026-11-07"
+ ],
+ "tiles": [
+  "43RDQ",
+  "43SDR"
+ ],
+ "report_conf": 0.4,
+ "kilns": 187,
+ "by_class": {
+  "FCBK": 181,
+  "Zigzag": 5,
+  "CFCBK": 1
+ },
+ "kilns_at_or_above_conf": 484,
+ "patches": 2429,
+ "skipped": 0,
+ "boxes": 749
+}

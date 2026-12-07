@@ -1,0 +1,1155 @@
+{
+ "date": "2026-12-07",
+ "days": [
+  "2026-10-18",
+  "2026-10-28",
+  "2026-11-07"
+ ],
+ "conf": 0.4,
+ "radius_m": 100.0,
+ "igp_in_district": 184,
+ "igp_by_type": {
+  "FCBK": 138,
+  "Zigzag": 46
+ },
+ "igp_found": 118,
+ "igp_not_found": 66,
+ "missed_by_reason": {
+  "taken": 11,
+  "weak": 13,
+  "near": 11,
+  "none": 31
+ },
+ "detections": 187,
+ "detections_by_type": {
+  "FCBK": 181,
+  "Zigzag": 5,
+  "CFCBK": 1
+ },
+ "detections_in_igp": 118,
+ "detections_not_in_igp": 69,
+ "additions_at_conf": 12,
+ "updated_list": 196,
+ "share_of_detections_that_are_kilns": 0.695,
+ "type_checked": 118,
+ "type_agrees": 87,
+ "type_by_igp_class": {
+  "FCBK": {
+   "matched": 88,
+   "same": 86,
+   "model_said": {
+    "FCBK": 86,
+    "Zigzag": 2
+   }
+  },
+  "Zigzag": {
+   "matched": 30,
+   "same": 1,
+   "model_said": {
+    "FCBK": 29,
+    "Zigzag": 1
+   }
+  }
+ },
+ "skdb_available": true,
+ "additions_in_sentinelkilndb": 8,
+ "not_kilns_in_sentinelkilndb": 0,
+ "by_threshold": [
+  {
+   "conf": 0.4,
+   "detections": 187,
+   "kilns": 130,
+   "not_kilns": 57,
+   "not_checked": 0,
+   "share_kilns": 0.695,
+   "share_of_updated_list_found": 0.663
+  },
+  {
+   "conf": 0.45,
+   "detections": 150,
+   "kilns": 115,
+   "not_kilns": 35,
+   "not_checked": 0,
+   "share_kilns": 0.767,
+   "share_of_updated_list_found": 0.587
+  },
+  {
+   "conf": 0.5,
+   "detections": 113,
+   "kilns": 87,
+   "not_kilns": 26,
+   "not_checked": 0,
+   "share_kilns": 0.77,
+   "share_of_updated_list_found": 0.444
+  },
+  {
+   "conf": 0.55,
+   "detections": 76,
+   "kilns": 63,
+   "not_kilns": 13,
+   "not_checked": 0,
+   "share_kilns": 0.829,
+   "share_of_updated_list_found": 0.321
+  },
+  {
+   "conf": 0.6,
+   "detections": 38,
+   "kilns": 29,
+   "not_kilns": 9,
+   "not_checked": 0,
+   "share_kilns": 0.763,
+   "share_of_updated_list_found": 0.148
+  },
+  {
+   "conf": 0.65,
+   "detections": 16,
+   "kilns": 10,
+   "not_kilns": 6,
+   "not_checked": 0,
+   "share_kilns": 0.625,
+   "share_of_updated_list_found": 0.051
+  },
+  {
+   "conf": 0.7,
+   "detections": 1,
+   "kilns": 0,
+   "not_kilns": 1,
+   "not_checked": 0,
+   "share_kilns": 0.0,
+   "share_of_updated_list_found": 0.0
+  }
+ ],
+ "igp_by_threshold": [
+  {
+   "conf": 0.25,
+   "detections": 319,
+   "matched": 127,
+   "share_of_detections_in_list": 0.398,
+   "share_of_list_found": 0.69
+  },
+  {
+   "conf": 0.3,
+   "detections": 257,
+   "matched": 125,
+   "share_of_detections_in_list": 0.486,
+   "share_of_list_found": 0.679
+  },
+  {
+   "conf": 0.4,
+   "detections": 187,
+   "matched": 118,
+   "share_of_detections_in_list": 0.631,
+   "share_of_list_found": 0.641
+  },
+  {
+   "conf": 0.5,
+   "detections": 113,
+   "matched": 80,
+   "share_of_detections_in_list": 0.708,
+   "share_of_list_found": 0.435
+  },
+  {
+   "conf": 0.6,
+   "detections": 38,
+   "matched": 27,
+   "share_of_detections_in_list": 0.711,
+   "share_of_list_found": 0.147
+  }
+ ],
+ "sentinelkilndb": {
+  "kilns_in_district": 157,
+  "by_class": {
+   "FCBK": 105,
+   "Zigzag": 52
+  },
+  "matched": 115,
+  "share_of_detections_in_list": 0.615,
+  "share_of_list_found": 0.732,
+  "same_class_when_matched": 76
+ },
+ "igp_close_pairs": [
+  {
+   "ids": [
+    "BKP-9247",
+    "BKP-9251"
+   ],
+   "metres": 13,
+   "found_by_model": [
+    false,
+    true
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9349",
+    "BKP-9351"
+   ],
+   "metres": 14,
+   "found_by_model": [
+    true,
+    false
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9338",
+    "BKP-9339"
+   ],
+   "metres": 17,
+   "found_by_model": [
+    true,
+    false
+   ]
+  },
+  {
+   "ids": [
+    "BKP-5748",
+    "BKP-5749"
+   ],
+   "metres": 18,
+   "found_by_model": [
+    false,
+    true
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9270",
+    "BKP-9271"
+   ],
+   "metres": 21,
+   "found_by_model": [
+    true,
+    false
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9336",
+    "BKP-9340"
+   ],
+   "metres": 21,
+   "found_by_model": [
+    false,
+    false
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9353",
+    "BKP-9357"
+   ],
+   "metres": 21,
+   "found_by_model": [
+    false,
+    false
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9278",
+    "BKP-9279"
+   ],
+   "metres": 25,
+   "found_by_model": [
+    false,
+    true
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9350",
+    "BKP-9353"
+   ],
+   "metres": 29,
+   "found_by_model": [
+    false,
+    false
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9342",
+    "BKP-9344"
+   ],
+   "metres": 35,
+   "found_by_model": [
+    true,
+    false
+   ]
+  },
+  {
+   "ids": [
+    "BKP-9363",
+    "BKP-9365"
+   ],
+   "metres": 38,
+   "found_by_model": [
+    true,
+    false
+   ]
+  }
+ ],
+ "typical_kiln_m": [
+  100,
+  50
+ ],
+ "additions": [
+  {
+   "kiln_id": "SPX-LHR-01",
+   "detection_id": "LHR-0023",
+   "type": "FCBK",
+   "confidence": 0.6341,
+   "lat": 31.563097,
+   "lon": 74.550304,
+   "length_m": 99.2,
+   "width_m": 48.3,
+   "bearing_deg": 89.6,
+   "sentinelkilndb_id": "SKDB-0064",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.563097,74.550304,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-02",
+   "detection_id": "LHR-0031",
+   "type": "FCBK",
+   "confidence": 0.6156,
+   "lat": 31.30076,
+   "lon": 74.132351,
+   "length_m": 97.3,
+   "width_m": 45.9,
+   "bearing_deg": 126.6,
+   "sentinelkilndb_id": "SKDB-0087",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.300760,74.132351,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-03",
+   "detection_id": "LHR-0041",
+   "type": "FCBK",
+   "confidence": 0.5968,
+   "lat": 31.564823,
+   "lon": 74.497288,
+   "length_m": 107.2,
+   "width_m": 48.8,
+   "bearing_deg": 12.3,
+   "sentinelkilndb_id": "SKDB-0156",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.564823,74.497288,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-04",
+   "detection_id": "LHR-0048",
+   "type": "FCBK",
+   "confidence": 0.5854,
+   "lat": 31.563129,
+   "lon": 74.540222,
+   "length_m": 108.4,
+   "width_m": 48.9,
+   "bearing_deg": 89.7,
+   "sentinelkilndb_id": "",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.563129,74.540222,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-05",
+   "detection_id": "LHR-0055",
+   "type": "FCBK",
+   "confidence": 0.5785,
+   "lat": 31.394728,
+   "lon": 74.403424,
+   "length_m": 102.3,
+   "width_m": 49.7,
+   "bearing_deg": 109.3,
+   "sentinelkilndb_id": "SKDB-0056",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.394728,74.403424,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-06",
+   "detection_id": "LHR-0059",
+   "type": "FCBK",
+   "confidence": 0.5716,
+   "lat": 31.248152,
+   "lon": 74.246148,
+   "length_m": 113.2,
+   "width_m": 53.1,
+   "bearing_deg": 115.2,
+   "sentinelkilndb_id": "",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.248152,74.246148,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-07",
+   "detection_id": "LHR-0094",
+   "type": "FCBK",
+   "confidence": 0.5296,
+   "lat": 31.627206,
+   "lon": 74.478785,
+   "length_m": 105.4,
+   "width_m": 53.1,
+   "bearing_deg": 92.1,
+   "sentinelkilndb_id": "",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.627206,74.478785,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-08",
+   "detection_id": "LHR-0118",
+   "type": "FCBK",
+   "confidence": 0.4879,
+   "lat": 31.582006,
+   "lon": 74.425951,
+   "length_m": 102.8,
+   "width_m": 48.2,
+   "bearing_deg": 97.9,
+   "sentinelkilndb_id": "SKDB-0032",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.582006,74.425951,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-09",
+   "detection_id": "LHR-0126",
+   "type": "FCBK",
+   "confidence": 0.4799,
+   "lat": 31.643601,
+   "lon": 74.479574,
+   "length_m": 89.4,
+   "width_m": 48.6,
+   "bearing_deg": 91.9,
+   "sentinelkilndb_id": "SKDB-0085",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.643601,74.479574,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-10",
+   "detection_id": "LHR-0174",
+   "type": "FCBK",
+   "confidence": 0.4136,
+   "lat": 31.250208,
+   "lon": 74.232314,
+   "length_m": 112.2,
+   "width_m": 49.6,
+   "bearing_deg": 24.7,
+   "sentinelkilndb_id": "SKDB-0127",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.250208,74.232314,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-11",
+   "detection_id": "LHR-0179",
+   "type": "FCBK",
+   "confidence": 0.4101,
+   "lat": 31.276728,
+   "lon": 74.251948,
+   "length_m": 102.0,
+   "width_m": 53.4,
+   "bearing_deg": 92.1,
+   "sentinelkilndb_id": "SKDB-0017",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.276728,74.251948,400m/data=!3m1!1e3"
+  },
+  {
+   "kiln_id": "SPX-LHR-12",
+   "detection_id": "LHR-0186",
+   "type": "FCBK",
+   "confidence": 0.4026,
+   "lat": 31.626076,
+   "lon": 74.504586,
+   "length_m": 69.8,
+   "width_m": 39.3,
+   "bearing_deg": 89.0,
+   "sentinelkilndb_id": "",
+   "source": "Added by Spatialox: model detection checked by eye",
+   "google_maps": "https://www.google.com/maps/@31.626076,74.504586,400m/data=!3m1!1e3"
+  }
+ ],
+ "not_kilns": [
+  {
+   "detection_id": "LHR-0001",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.7179,
+   "lat": 31.394772,
+   "lon": 74.557728,
+   "length_m": 90.3,
+   "width_m": 41.1,
+   "bearing_deg": 0.9,
+   "google_maps": "https://www.google.com/maps/@31.394772,74.557728,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0007",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.6875,
+   "lat": 31.519611,
+   "lon": 74.556087,
+   "length_m": 101.6,
+   "width_m": 46.0,
+   "bearing_deg": 180.0,
+   "google_maps": "https://www.google.com/maps/@31.519611,74.556087,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0009",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.6712,
+   "lat": 31.423814,
+   "lon": 74.571279,
+   "length_m": 98.7,
+   "width_m": 48.7,
+   "bearing_deg": 92.7,
+   "google_maps": "https://www.google.com/maps/@31.423814,74.571279,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0013",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.6628,
+   "lat": 31.661248,
+   "lon": 74.471962,
+   "length_m": 98.2,
+   "width_m": 46.2,
+   "bearing_deg": 88.6,
+   "google_maps": "https://www.google.com/maps/@31.661248,74.471962,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0015",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.6552,
+   "lat": 31.590362,
+   "lon": 74.542666,
+   "length_m": 110.5,
+   "width_m": 52.4,
+   "bearing_deg": 88.2,
+   "google_maps": "https://www.google.com/maps/@31.590362,74.542666,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0016",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.6526,
+   "lat": 31.336659,
+   "lon": 74.098826,
+   "length_m": 96.5,
+   "width_m": 46.3,
+   "bearing_deg": 27.3,
+   "google_maps": "https://www.google.com/maps/@31.336659,74.098826,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0021",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.6374,
+   "lat": 31.64839,
+   "lon": 74.435893,
+   "length_m": 92.8,
+   "width_m": 42.6,
+   "bearing_deg": 177.7,
+   "google_maps": "https://www.google.com/maps/@31.648390,74.435893,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0024",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.634,
+   "lat": 31.557744,
+   "lon": 74.594932,
+   "length_m": 101.1,
+   "width_m": 47.0,
+   "bearing_deg": 0.9,
+   "google_maps": "https://www.google.com/maps/@31.557744,74.594932,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0034",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.6113,
+   "lat": 31.566762,
+   "lon": 74.582991,
+   "length_m": 87.1,
+   "width_m": 43.2,
+   "bearing_deg": 91.4,
+   "google_maps": "https://www.google.com/maps/@31.566762,74.582991,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0049",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5833,
+   "lat": 31.463917,
+   "lon": 74.56526,
+   "length_m": 81.0,
+   "width_m": 40.9,
+   "bearing_deg": 0.1,
+   "google_maps": "https://www.google.com/maps/@31.463917,74.565260,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0056",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5747,
+   "lat": 31.451661,
+   "lon": 74.523556,
+   "length_m": 80.3,
+   "width_m": 39.2,
+   "bearing_deg": 3.3,
+   "google_maps": "https://www.google.com/maps/@31.451661,74.523556,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0073",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5521,
+   "lat": 31.375699,
+   "lon": 74.506426,
+   "length_m": 111.2,
+   "width_m": 50.0,
+   "bearing_deg": 159.3,
+   "google_maps": "https://www.google.com/maps/@31.375699,74.506426,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0075",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5509,
+   "lat": 31.282784,
+   "lon": 74.182797,
+   "length_m": 99.2,
+   "width_m": 48.8,
+   "bearing_deg": 88.9,
+   "google_maps": "https://www.google.com/maps/@31.282784,74.182797,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0077",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5463,
+   "lat": 31.50953,
+   "lon": 74.544095,
+   "length_m": 96.0,
+   "width_m": 46.7,
+   "bearing_deg": 8.4,
+   "google_maps": "https://www.google.com/maps/@31.509530,74.544095,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0078",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.546,
+   "lat": 31.293538,
+   "lon": 74.169493,
+   "length_m": 94.5,
+   "width_m": 44.1,
+   "bearing_deg": 24.2,
+   "google_maps": "https://www.google.com/maps/@31.293538,74.169493,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0080",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5442,
+   "lat": 31.256986,
+   "lon": 74.223113,
+   "length_m": 89.5,
+   "width_m": 42.1,
+   "bearing_deg": 171.4,
+   "google_maps": "https://www.google.com/maps/@31.256986,74.223113,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0081",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5438,
+   "lat": 31.408807,
+   "lon": 74.084785,
+   "length_m": 95.5,
+   "width_m": 48.8,
+   "bearing_deg": 93.9,
+   "google_maps": "https://www.google.com/maps/@31.408807,74.084785,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0085",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5399,
+   "lat": 31.551568,
+   "lon": 74.338735,
+   "length_m": 83.2,
+   "width_m": 41.3,
+   "bearing_deg": 115.1,
+   "google_maps": "https://www.google.com/maps/@31.551568,74.338735,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0089",
+   "verdict": "not a kiln",
+   "model_type": "Zigzag",
+   "confidence": 0.536,
+   "lat": 31.311916,
+   "lon": 74.398548,
+   "length_m": 89.8,
+   "width_m": 46.3,
+   "bearing_deg": 172.6,
+   "google_maps": "https://www.google.com/maps/@31.311916,74.398548,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0091",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5326,
+   "lat": 31.345681,
+   "lon": 74.375937,
+   "length_m": 98.9,
+   "width_m": 46.5,
+   "bearing_deg": 154.6,
+   "google_maps": "https://www.google.com/maps/@31.345681,74.375937,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0093",
+   "verdict": "not a kiln",
+   "model_type": "CFCBK",
+   "confidence": 0.5303,
+   "lat": 31.262946,
+   "lon": 74.207902,
+   "length_m": 74.6,
+   "width_m": 71.3,
+   "bearing_deg": 1.4,
+   "google_maps": "https://www.google.com/maps/@31.262946,74.207902,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0099",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.525,
+   "lat": 31.402589,
+   "lon": 74.574796,
+   "length_m": 99.4,
+   "width_m": 48.2,
+   "bearing_deg": 1.3,
+   "google_maps": "https://www.google.com/maps/@31.402589,74.574796,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0103",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5142,
+   "lat": 31.39011,
+   "lon": 74.422232,
+   "length_m": 100.4,
+   "width_m": 45.9,
+   "bearing_deg": 71.0,
+   "google_maps": "https://www.google.com/maps/@31.390110,74.422232,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0104",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.514,
+   "lat": 31.299218,
+   "lon": 74.200129,
+   "length_m": 90.6,
+   "width_m": 38.8,
+   "bearing_deg": 18.4,
+   "google_maps": "https://www.google.com/maps/@31.299218,74.200129,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0105",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5135,
+   "lat": 31.397171,
+   "lon": 74.377628,
+   "length_m": 90.0,
+   "width_m": 52.7,
+   "bearing_deg": 177.8,
+   "google_maps": "https://www.google.com/maps/@31.397171,74.377628,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0107",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.5113,
+   "lat": 31.390526,
+   "lon": 74.093265,
+   "length_m": 80.4,
+   "width_m": 42.2,
+   "bearing_deg": 178.2,
+   "google_maps": "https://www.google.com/maps/@31.390526,74.093265,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0128",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4776,
+   "lat": 31.281184,
+   "lon": 74.304186,
+   "length_m": 73.6,
+   "width_m": 37.0,
+   "bearing_deg": 179.4,
+   "google_maps": "https://www.google.com/maps/@31.281184,74.304186,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0130",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4739,
+   "lat": 31.305676,
+   "lon": 74.155768,
+   "length_m": 103.3,
+   "width_m": 49.1,
+   "bearing_deg": 178.2,
+   "google_maps": "https://www.google.com/maps/@31.305676,74.155768,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0132",
+   "verdict": "not a kiln",
+   "model_type": "Zigzag",
+   "confidence": 0.4733,
+   "lat": 31.374559,
+   "lon": 74.363991,
+   "length_m": 84.1,
+   "width_m": 44.8,
+   "bearing_deg": 176.7,
+   "google_maps": "https://www.google.com/maps/@31.374559,74.363991,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0137",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4661,
+   "lat": 31.363083,
+   "lon": 74.426063,
+   "length_m": 85.2,
+   "width_m": 51.1,
+   "bearing_deg": 102.5,
+   "google_maps": "https://www.google.com/maps/@31.363083,74.426063,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0138",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4655,
+   "lat": 31.266984,
+   "lon": 74.095073,
+   "length_m": 94.1,
+   "width_m": 48.0,
+   "bearing_deg": 92.7,
+   "google_maps": "https://www.google.com/maps/@31.266984,74.095073,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0140",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4627,
+   "lat": 31.248788,
+   "lon": 74.173009,
+   "length_m": 92.3,
+   "width_m": 48.9,
+   "bearing_deg": 174.8,
+   "google_maps": "https://www.google.com/maps/@31.248788,74.173009,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0143",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4608,
+   "lat": 31.399726,
+   "lon": 74.182307,
+   "length_m": 90.3,
+   "width_m": 49.3,
+   "bearing_deg": 83.0,
+   "google_maps": "https://www.google.com/maps/@31.399726,74.182307,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0144",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4599,
+   "lat": 31.462304,
+   "lon": 74.6196,
+   "length_m": 85.1,
+   "width_m": 46.0,
+   "bearing_deg": 179.1,
+   "google_maps": "https://www.google.com/maps/@31.462304,74.619600,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0149",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.451,
+   "lat": 31.528251,
+   "lon": 74.39248,
+   "length_m": 80.1,
+   "width_m": 38.9,
+   "bearing_deg": 1.6,
+   "google_maps": "https://www.google.com/maps/@31.528251,74.392480,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0152",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4449,
+   "lat": 31.400619,
+   "lon": 74.130082,
+   "length_m": 83.6,
+   "width_m": 43.1,
+   "bearing_deg": 177.4,
+   "google_maps": "https://www.google.com/maps/@31.400619,74.130082,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0154",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4441,
+   "lat": 31.56193,
+   "lon": 74.464488,
+   "length_m": 105.7,
+   "width_m": 46.6,
+   "bearing_deg": 88.6,
+   "google_maps": "https://www.google.com/maps/@31.561930,74.464488,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0155",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4432,
+   "lat": 31.459651,
+   "lon": 74.512175,
+   "length_m": 91.3,
+   "width_m": 43.4,
+   "bearing_deg": 91.1,
+   "google_maps": "https://www.google.com/maps/@31.459651,74.512175,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0159",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4373,
+   "lat": 31.539453,
+   "lon": 74.407857,
+   "length_m": 66.3,
+   "width_m": 40.5,
+   "bearing_deg": 2.4,
+   "google_maps": "https://www.google.com/maps/@31.539453,74.407857,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0160",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4372,
+   "lat": 31.474412,
+   "lon": 74.310784,
+   "length_m": 90.0,
+   "width_m": 42.5,
+   "bearing_deg": 72.7,
+   "google_maps": "https://www.google.com/maps/@31.474412,74.310784,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0161",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4353,
+   "lat": 31.623223,
+   "lon": 74.468967,
+   "length_m": 68.3,
+   "width_m": 39.7,
+   "bearing_deg": 89.0,
+   "google_maps": "https://www.google.com/maps/@31.623223,74.468967,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0162",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4342,
+   "lat": 31.38192,
+   "lon": 74.378624,
+   "length_m": 91.4,
+   "width_m": 45.4,
+   "bearing_deg": 172.7,
+   "google_maps": "https://www.google.com/maps/@31.381920,74.378624,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0163",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4328,
+   "lat": 31.318712,
+   "lon": 74.075045,
+   "length_m": 107.0,
+   "width_m": 47.7,
+   "bearing_deg": 179.7,
+   "google_maps": "https://www.google.com/maps/@31.318712,74.075045,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0164",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4323,
+   "lat": 31.310708,
+   "lon": 74.122631,
+   "length_m": 108.2,
+   "width_m": 47.2,
+   "bearing_deg": 130.9,
+   "google_maps": "https://www.google.com/maps/@31.310708,74.122631,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0165",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4313,
+   "lat": 31.277095,
+   "lon": 74.076452,
+   "length_m": 100.5,
+   "width_m": 50.6,
+   "bearing_deg": 128.8,
+   "google_maps": "https://www.google.com/maps/@31.277095,74.076452,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0168",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4269,
+   "lat": 31.248703,
+   "lon": 74.170863,
+   "length_m": 108.6,
+   "width_m": 52.5,
+   "bearing_deg": 92.0,
+   "google_maps": "https://www.google.com/maps/@31.248703,74.170863,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0169",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4269,
+   "lat": 31.348559,
+   "lon": 74.125303,
+   "length_m": 118.5,
+   "width_m": 50.9,
+   "bearing_deg": 127.3,
+   "google_maps": "https://www.google.com/maps/@31.348559,74.125303,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0172",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4211,
+   "lat": 31.542528,
+   "lon": 74.228162,
+   "length_m": 110.0,
+   "width_m": 52.1,
+   "bearing_deg": 90.4,
+   "google_maps": "https://www.google.com/maps/@31.542528,74.228162,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0173",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.419,
+   "lat": 31.33845,
+   "lon": 74.056731,
+   "length_m": 75.7,
+   "width_m": 38.0,
+   "bearing_deg": 90.3,
+   "google_maps": "https://www.google.com/maps/@31.338450,74.056731,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0175",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.412,
+   "lat": 31.291696,
+   "lon": 74.231939,
+   "length_m": 97.4,
+   "width_m": 49.4,
+   "bearing_deg": 23.7,
+   "google_maps": "https://www.google.com/maps/@31.291696,74.231939,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0176",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4117,
+   "lat": 31.304733,
+   "lon": 74.31207,
+   "length_m": 61.4,
+   "width_m": 50.3,
+   "bearing_deg": 82.6,
+   "google_maps": "https://www.google.com/maps/@31.304733,74.312070,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0177",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4116,
+   "lat": 31.331446,
+   "lon": 74.137967,
+   "length_m": 114.0,
+   "width_m": 48.2,
+   "bearing_deg": 39.5,
+   "google_maps": "https://www.google.com/maps/@31.331446,74.137967,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0178",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4105,
+   "lat": 31.456291,
+   "lon": 74.327262,
+   "length_m": 89.8,
+   "width_m": 44.6,
+   "bearing_deg": 108.4,
+   "google_maps": "https://www.google.com/maps/@31.456291,74.327262,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0180",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4086,
+   "lat": 31.28008,
+   "lon": 74.374563,
+   "length_m": 84.0,
+   "width_m": 47.4,
+   "bearing_deg": 3.5,
+   "google_maps": "https://www.google.com/maps/@31.280080,74.374563,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0182",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4043,
+   "lat": 31.432568,
+   "lon": 74.31365,
+   "length_m": 92.8,
+   "width_m": 41.8,
+   "bearing_deg": 112.6,
+   "google_maps": "https://www.google.com/maps/@31.432568,74.313650,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0183",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4033,
+   "lat": 31.525315,
+   "lon": 74.254279,
+   "length_m": 87.3,
+   "width_m": 47.6,
+   "bearing_deg": 116.6,
+   "google_maps": "https://www.google.com/maps/@31.525315,74.254279,400m/data=!3m1!1e3"
+  },
+  {
+   "detection_id": "LHR-0184",
+   "verdict": "not a kiln",
+   "model_type": "FCBK",
+   "confidence": 0.4031,
+   "lat": 31.353599,
+   "lon": 74.047578,
+   "length_m": 105.1,
+   "width_m": 52.5,
+   "bearing_deg": 95.8,
+   "google_maps": "https://www.google.com/maps/@31.353599,74.047578,400m/data=!3m1!1e3"
+  }
+ ],
+ "detections_not_checked": [],
+ "warnings": []
+}
